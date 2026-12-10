@@ -67,20 +67,16 @@ The generated response is converted into speech using Microsoft Edge TTS with th
 ### 7. Avatar Animation
 The generated audio is passed to the 3D talking avatar, which plays the audio and synchronizes its mouth movements.
 
-##Knowledge Base & Reference Documents
+### Knowledge Base & Reference Documents
 
-FinBot uses a curated collection of financial reference documents as its knowledge base.
+## FinBot uses a curated collection of financial reference documents as its knowledge base.
 
 The following PDF documents were used:
 
 1.CREDIT SCORE CLARIFICATION.pdf – Reference material about credit scores and related concepts.
-
 2.CREDIT SCORE RBI.pdf – RBI-related credit score information.
-
 3.RBI.pdf – Banking and regulatory reference material.
-
 4.DICGC Information Booklet – Information about deposit insurance and depositor protection.
-
 5.Income Tax Tutorials – Income-tax Act, 2025 – Reference material covering income tax concepts and provisions.
 
 
