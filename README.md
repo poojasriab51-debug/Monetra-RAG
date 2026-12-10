@@ -74,8 +74,11 @@ The generated audio is passed to the 3D talking avatar, which plays the audio an
 The following PDF documents were used:
 
 1.CREDIT SCORE CLARIFICATION.pdf – Reference material about credit scores and related concepts.
+
 2.CREDIT SCORE RBI.pdf – RBI-related credit score information.
+
 3.RBI.pdf – Banking and regulatory reference material.
+
 4.DICGC Information Booklet – Information about deposit insurance and depositor protection.
 
 5.Income Tax Tutorials – Income-tax Act, 2025 – Reference material covering income tax concepts and provisions.
@@ -83,18 +86,6 @@ The following PDF documents were used:
 
 These documents are processed, divided into smaller text chunks, and converted into embeddings to support semantic retrieval when users ask questions.
 
-
-
-
-
-## Installation and Setup
-
-### Prerequisites
-
-- Python 3.10 or later
-- Node.js and npm
-- Groq API key
-- Git
 
 
 ## Future Improvements
@@ -117,8 +108,6 @@ Responses depend on the information available in the uploaded documents and the 
 
 **Poojasri**
 
-Electronics and Communication Engineering Student  
-Interested in Artificial Intelligence, Machine Learning, and building practical AI applications.
 
 ---
 
