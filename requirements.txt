@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+groq
+python-dotenv
+pypdf
+sentence-transformers
+numpy
+edge-tts
