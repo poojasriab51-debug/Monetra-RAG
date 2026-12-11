@@ -1,11 +1,84 @@
-# FinBot – Your AI-Powered Financial Companion
+# FinBot – AI-Powered Financial Knowledge Assistant
 
-**Making financial knowledge easier to understand, one conversation at a time.**
+An intelligent financial education chatbot that combines **Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), Text-to-Speech (TTS), and a 3D talking avatar** to make financial knowledge more accessible and interactive.
 
-FinBot is an AI-powered financial assistant designed to make financial information more accessible, understandable, and interactive. It combines Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and voice-based interaction to help users explore financial topics through natural conversations.
+FinBot answers financial questions using information retrieved from uploaded PDF documents and delivers responses through a conversational AI interface with voice and lip-sync.
 
-Unlike a conventional chatbot that relies only on general AI knowledge, FinBot retrieves relevant information from a curated collection of financial documents before generating responses. This helps provide answers that are more relevant to the user's questions and grounded in available reference material.
+## Overview
 
+FinBot is designed to help users understand financial concepts such as credit scores, banking, loans, deposit insurance, and income tax.
+
+Unlike a traditional chatbot, FinBot uses document-based retrieval to ground its responses in a collection of financial PDFs. It also integrates speech generation and an animated digital human to create a more engaging conversational experience.
+
+## Features
+
+- **Retrieval-Augmented Generation (RAG):** Retrieves relevant information from financial PDF documents before generating answers.
+- **Semantic Search:** Uses Sentence Transformers to convert text into numerical embeddings and identify relevant document chunks.
+- **AI-Powered Responses:** Generates natural-language responses using the Groq API.
+- **PDF Knowledge Base:** Extracts and processes information from uploaded financial documents.
+- **Voice Generation:** Converts chatbot responses into speech using Microsoft Edge TTS.
+- **3D Talking Avatar:** Features an animated female digital human with blinking and audio-driven lip-sync.
+- **Source References:** Displays the source PDF filenames and page numbers associated with retrieved information.
+- **Interactive Web Interface:** Built using React and Vite.
+
+## Technology Stack
+
+| Component | Technology |
+|---|---|
+| Frontend | React.js, Vite |
+| Backend | Python, FastAPI |
+| AI / LLM | Groq API |
+| LLM Model | openai/gpt-oss-20b |
+| Embeddings | Sentence Transformers |
+| Embedding Model | all-MiniLM-L6-v2 |
+| Vector Similarity | NumPy Cosine Similarity |
+| PDF Processing | PyPDF |
+| Text-to-Speech | Microsoft Edge TTS |
+| Avatar | Talking Avatar, Three.js |
+| API Communication | REST API |
+
+## How It Works
+
+### 1. PDF Processing
+Financial PDF documents are uploaded to the knowledge base. PyPDF extracts text from each page.
+
+### 2. Text Chunking
+The extracted text is divided into smaller chunks to make document retrieval more efficient.
+
+- Chunk size: 1000 characters
+- Chunk overlap: 150 characters
+
+### 3. Embedding Generation
+The `all-MiniLM-L6-v2` Sentence Transformer model converts document chunks into 384-dimensional embeddings.
+
+### 4. Semantic Retrieval
+When a user submits a question, FinBot generates a query embedding and calculates cosine similarity using NumPy to retrieve the three most relevant document chunks.
+
+### 5. Response Generation
+The retrieved information is passed as context to the Groq-hosted language model, which generates a response grounded in the available documents.
+
+### 6. Voice Generation
+The generated response is converted into speech using Microsoft Edge TTS with the `en-IN-NeerjaNeural` voice.
+
+### 7. Avatar Animation
+The generated audio is passed to the 3D talking avatar, which plays the audio and synchronizes its mouth movements.
+
+
+
+
+## Future Improvements
+
+- Full-body 3D digital human with natural gestures.
+- Multilingual financial conversations.
+- Improved conversational memory.
+- More financial document collections.
+- Advanced document ranking and retrieval.
+- Deployment with cloud hosting.
+- Improved speech interaction and real-time voice conversations.
+
+
+
+*Built with the goal of making financial knowledge more interactive through AI.*
 ### What Makes FinBot Different?
 
 FinBot brings together three key capabilities:
@@ -55,4 +128,15 @@ Python • React • Vite • FastAPI • Groq API • GPT-OSS-20B • Sentence 
 
 The goal of FinBot is to make financial knowledge less intimidating and easier to access. By combining document-grounded AI with voice interaction and a visual conversational interface, the project explores how AI can create a more approachable way for people to understand financial information.
 
-**FinBot is an exploration of the intersection of Generative AI, Retrieval-Augmented Generation, and human-computer interaction.**<img width="1162" height="675" alt="95ED8C27-0153-44D5-B53E-E1B805A80A5D_1_105_c" src="https://github.com/user-attachments/assets/f27b7305-7a9f-48f2-ae7b-08188cd0cbed" />
+**FinBot is an exploration of the intersection of Generative AI, Retrieval-Augmented Generation, and human-computer interaction.**<img width="1162" height="675" alt="95ED8C27-0153-44D5-B53E-E1B805A80A5D_1_105_c" src="https://github.com/user-attachments/assets/f27b7305-7a9f-48f2-ae7b-08188cd0cbed" /> 
+
+## Disclaimer
+
+FinBot is an educational project intended to provide general financial information. It is not a substitute for professional financial, legal, tax, or investment advice.
+
+Responses depend on the information available in the uploaded documents and the language model.
+
+## Author
+
+**Poojasri**
+
